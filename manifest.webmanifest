@@ -1,0 +1,24 @@
+{
+  "id": "./app/",
+  "name": "ZedNav: Zambia Navigation app",
+  "short_name": "ZedNav",
+  "description": "Offline maps, GPS, compass and land measuring for Zambia.",
+  "start_url": "./app/",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#146D46",
+  "categories": ["navigation", "utilities", "productivity"],
+  "icons": [
+    {"src": "icons/zednav-icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/zednav-icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/zednav-icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "icons/zednav-icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "screenshots": [
+    {"src": "shots/map.webp", "sizes": "780x1688", "type": "image/webp", "form_factor": "narrow", "label": "Map screen"},
+    {"src": "shots/land.webp", "sizes": "780x1688", "type": "image/webp", "form_factor": "narrow", "label": "A measured land"},
+    {"src": "shots/compass.webp", "sizes": "780x1688", "type": "image/webp", "form_factor": "narrow", "label": "Compass"}
+  ]
+}
